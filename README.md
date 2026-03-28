@@ -1,4 +1,12 @@
-## Hi there 👋
+# Hi, I'm Ananya Singh 👋
+
+🎓 **Branch:** Computer Science 
+📅 **Year:** 1st Year
+
+🌱 I’m currently learning and exploring the world of technology, design, and problem-solving. I hope to build strong skills in software development and create impactful digital experiences in the future.
+
+✨ Always curious, always growing.
+
 
 <!--
 **ananya25BCE/ananya25BCE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
